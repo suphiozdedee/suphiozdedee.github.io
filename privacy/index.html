@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
+    <script src="/appearance.js"></script>
     <meta name="robots" content="index, follow" />
     <meta name="description" content="This document explains how data of PlanicWorks users and companies is collected, processed and protected." />
     <link rel="canonical" href="https://planicworks.com/privacy/" />
@@ -32,6 +33,13 @@
       ul { margin: 0; padding-left: 22px; }
       li + li { margin-top: 8px; }
       footer { padding: 24px 0 48px; color: #94a3b8; font-size: 13px; text-align: center; }
+      html.planicworks-light { color-scheme: light; }
+      .planicworks-light body { background: #f1f5fa; color: #14243b; }
+      .planicworks-light :is(header, article) { background: white; box-shadow: 0 8px 24px #23385509; }
+      .planicworks-light :is(p, li, .intro, .updated, footer) { color: #435670; }
+      .planicworks-light h2 { color: #14243b; }
+      .planicworks-light :is(a, .badge) { color: #2156ba; }
+      .planicworks-light .brand-logo { content: url('/brand/planicworks-wordmark-color.png'); }
       @media (max-width: 520px) {
         main { padding-top: 34px; }
         article { border-radius: 14px; }

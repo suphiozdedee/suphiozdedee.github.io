@@ -19,6 +19,8 @@
     <meta name="theme-color" content="#0A0A0D" />
     <meta name="color-scheme" content="dark" />
 
+    <script src="/appearance.js"></script>
+
     <!-- ─── PWA / Add to Home Screen ──────────────────────────── -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -184,11 +186,20 @@
         0% { transform: translateX(-105%); }
         100% { transform: translateX(280%); }
       }
+      html.planicworks-light {
+        color-scheme: light;
+        --planicworks-bg: #f1f5fa;
+        --planicworks-text: #14243b;
+        --planicworks-muted: #495b72;
+      }
+      .planicworks-light .planicworks-boot { background: var(--planicworks-bg); }
+      .planicworks-light .planicworks-boot-card { background: white; box-shadow: 0 12px 32px #23385512; }
+      .planicworks-light .planicworks-boot-brand img { content: url('/brand/planicworks-wordmark-color.png'); }
     </style>
-    <script type="module" crossorigin src="/assets/index-XVCeoXOz.js"></script>
+    <script type="module" crossorigin src="/assets/index-CkKMNHYa.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/_commonjsHelpers-lGe4XDVY.js">
     <link rel="modulepreload" crossorigin href="/assets/vendor-react-CrypylSO.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-D5-3s2wg.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-BQyNe9ZE.css">
       <meta data-planicworks-static-seo-meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
       <link data-planicworks-static-seo-meta rel="canonical" href="https://planicworks.com/cerez-politikasi/" />
   </head>
